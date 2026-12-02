@@ -1,4 +1,6 @@
-# Redshift data models and utilities
+# [ARCHIVED] Redshift data models and utilities
+
+> _This package has been archived and is no longer maintained._
 
 [dbt](https://www.getdbt.com) models for [Redshift](https://aws.amazon.com/redshift/) warehouses.
 
